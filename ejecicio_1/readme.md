@@ -1,0 +1,1 @@
+crea un formulario con 2 un input (nombre y contaseña) y un boton aceptar al pulsar el boton aparedera la fease "Hola nombre " tu contraseña es contraseña tanto por consola como por alert
